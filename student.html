@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./mean.css">
+</head>
+
+<body>
+
+
+
+
+    <header>
+        <div class="header-content">
+            <div class="logo">204-Maktab</div>
+            <button id="menu-toggle" class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+            <div id="overlay" class="overlay" onclick="closeMenu()"></div>
+
+            <button id="close-btn" class="close-btn" onclick="closeMenu()">✖</button>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="./index.html">🏠 Bosh sahifa</a></li>
+                    <li><a href="./teacher.html">👩‍🏫 O'qituvchilar</a></li>
+                    <li><a href="./subject.html">📘 Fanlarimiz</a></li>
+                    <li><a href="./reapsetion.html">👨‍💼 Maktab vakillari</a></li>
+                    <li><a href="./student.html">🎓 Namunali o'quvchilar</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <h2 class="section-title">Namunali o'quvchilarimiz</h2>
+    <div class="cards-grid">
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Kamolova Zarina</h3>
+            <p><strong>11-sinf</strong></p>
+            <p>Respublika matematika olimpiadasi g'olibi, 100% natija</p>
+        </div>
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Ergashev Bobur</h3>
+            <p><strong>10-sinf</strong></p>
+            <p>Fizika fani bo'yicha xalqaro olimpiada ishtirokchisi</p>
+        </div>
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Mirzayeva Madina</h3>
+            <p><strong>11-sinf</strong></p>
+            <p>Ingliz tili IELTS 8.0 ball, Prezident stipendiyasi sohibi</p>
+        </div>
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Karimov Jasur</h3>
+            <p><strong>9-sinf</strong></p>
+            <p>Informatika olimpiadasi g'olibi, dasturlash bo'yicha sertifikatlari</p>
+        </div>
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Umarova Dilnoza</h3>
+            <p><strong>10-sinf</strong></p>
+            <p>Kimyo fani bo'yicha respublika olimpiadasi ishtirokchisi</p>
+        </div>
+        <div class="card teacher-card">
+            <div class="teacher-img">🎓</div>
+            <h3>Tursunov Sardor</h3>
+            <p><strong>11-sinf</strong></p>
+            <p>Ko'p fanlardan a'lo baholi, maktab o'quv kengashi a'zosi</p>
+        </div>
+    </div>
+
+    <script src="./bd.js"></script>
+
+</body>
+
+</html>

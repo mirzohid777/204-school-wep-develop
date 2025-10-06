@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./mean.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="logo">204-Maktab</div>
+            <button id="menu-toggle" class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+            <div id="overlay" class="overlay" onclick="closeMenu()"></div>
+
+            <button id="close-btn" class="close-btn" onclick="closeMenu()">✖</button>
+
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="./index.html">🏠 Bosh sahifa</a></li>
+                    <li><a href="./teacher.html">👩‍🏫 O'qituvchilar</a></li>
+                    <li><a href="./subject.html">📘 Fanlarimiz</a></li>
+                    <li><a href="./reapsetion.html">👨‍💼 Maktab vakillari</a></li>
+                    <li><a href="./student.html">🎓 Namunali o'quvchilar</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+
+    <div id="home-section">
+        <div class="hero">
+            <h1>204-Maktabga xush kelibsiz!</h1>
+            <p>Zamonaviy ta'lim va rivojlanish markazi</p>
+        </div>
+
+        <section>
+            <h2 class="section-title">Bizning afzalliklarimiz</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3>Yuqori sifatli ta'lim</h3>
+                    <p>Zamonaviy o'quv dasturlari va tajribali o'qituvchilar bilan sifatli ta'lim</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🏆</div>
+                    <h3>Yutuqlar</h3>
+                    <p>O'quvchilarimiz olimpiadalarda va tanlovlarda muntazam g'alaba qozonishadi</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Zamonaviy jihozlar</h3>
+                    <p>Barcha sinflar kompyuter va zamonaviy texnologiyalar bilan ta'minlangan</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎨</div>
+                    <h3>To'garaklar</h3>
+                    <p>Sport, san'at va ilmiy to'garaklar faoliyati muntazam olib boriladi</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="stats">
+            <h2 style="margin-bottom: 2rem;">Bizning natijalarimiz</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3>850+</h3>
+                    <p>O'quvchilar</p>
+                </div>
+                <div class="stat-item">
+                    <h3>60+</h3>
+                    <p>O'qituvchilar</p>
+                </div>
+                <div class="stat-item">
+                    <h3>15+</h3>
+                    <p>Fanlar</p>
+                </div>
+                <div class="stat-item">
+                    <h3>25+</h3>
+                    <p>To'garaklar</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <p>&copy; 2024 204-Maktab. Barcha huquqlar himoyalangan.</p>
+        <p>Manzil: Toshkent shahri | Telefon: +998 71 123-45-67</p>
+    </footer>
+    <script src="./bd.js"></script>
+</body>
+
+</html>
